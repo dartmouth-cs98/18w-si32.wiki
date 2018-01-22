@@ -1,5 +1,5 @@
 # Si32
-### Team Members | CS98 17F
+### Gabe Boning, Kyle Dotterrer, Paul Spangfort, Robin Jayaswal, Tong Xu | CS98 17F
 
 (Insert a Team Photo URL here)
 
