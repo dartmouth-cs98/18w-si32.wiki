@@ -1,7 +1,7 @@
 # Si32
 ### CS98 17F
 
-(Insert a Team Photo URL here)
+(Team Photo Forthcoming)
 
 ## Problem Statement
 
