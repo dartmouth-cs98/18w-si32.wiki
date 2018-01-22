@@ -64,8 +64,6 @@ Outline your development strategy with general feature milestones - identify min
 
 ## Implementation Challenges
 
-What development challenges have you thought about so far?  Identify any risks and briefly discuss possible workarounds / alternatives.
-
 Safely running user code. The running of user code is in and of itself a technical we do not have experience with, and doing so without being exposed to vulnerabilities is a challenge as well.
 
 Game mechanics can be more complicated than they seem.
