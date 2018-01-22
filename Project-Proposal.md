@@ -5,21 +5,33 @@
 
 ## Problem Statement
 
-What is the problem you are aiming to solve? Who are your target users?
+Provide an engaging online competitive platform for users to learn and hone their AI programming skills.
 
 ## Impact
 
-Briefly explain how the project meets a real-world need.
+Video games provide incentives and mechanisms that retain users and draw them into alternate universes. Players spend endless hours exploring these worlds in pursuit of becoming the best. But these hours reflect in little to no actual improvement of the player in the real world. By creating an environment in which you can only increase your standing in the game by improving your own problem-solving or programming abilities, Si32 promotes self-directed learning and creative problem solving.
 
 ## Prior Work
 
-Include any existing solutions and explain how you plan on differentiating your product. You should have ~10 different sources. These can range from commercial/competitive solutions to research papers that inform some part of your product.
+- [Halite](https://halite.io/): an online AI programming challenge
+- [AI Arena](https://github.com/hilkoc/AI_Arena): platform for creating shared environments in which AI agents interact
+- [Ants AI Challenge](http://ants.aichallenge.org/): former competition for user-created "ant colonies" to fight for domination
+- [Kasparov defeated by AI](http://www.washingtonpost.com/wp-srv/tech/analysis/kasparov/kasparov.htm), [AlphaGo](https://deepmind.com/research/alphago/): chess, Go, and other "traditional" games have an established history of human vs. AI research. 
+
 
 ## Proposed Solution
 
-Briefly describe your proposed solution.  How does it work and what does it do?
+A online platform that allows users to submit their AI bots, and then pits the bots against in a shared environment.
+
+What establishes our solution as categorically different from existing work is the intentional focus on guided learning, to allow users without extensive programming experience the ability to use our platform. Halite and other similar arenas have all been created from the desire to identify talent, push the bounds of AI, or otherwise server their parent tech companies. With a focus on education, we reach a different user base. 
 
 ## Team
+
+Gabe Boning
+Kyle Dotterrer
+Robin Jayaswal
+Paul Spangfort
+Tong Xu
 
 Who are your team members? Identify what skills each team member brings to the table as well as preferred work style (take charge, work alone, pair programming, etc).
 
