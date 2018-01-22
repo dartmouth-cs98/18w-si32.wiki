@@ -41,6 +41,27 @@ We all recognize and appreciate the benefits of working together, but pragmatica
 
 Outline your development strategy with general feature milestones - identify minimum viable product features and optional stretch goals. Explain how you plan to test your product.
 
+MVP: 
+
+**Infrastructure MVP**: Get super simple user generated code running on our server.
+* STDOUT/STDIN communication library, game agnostic
+* Just running locally
+
+**User facing side MVP**: Basic react app with sign up functionality. Ability to upload code files and store them on user.
+
+**Baseline Game Engine and Proof of Concept Bots**: Decide on a baseline game that is super simple but still has specific rules and objectives. Build the engine for this game, and simple bots that play it.
+
+Beyond:
+
+**Set up real online infrastructure to run user bots**: Docker setup to pull code from users and play them against each other.
+
+**More complicated game rules and bots**: Extend the simple game we started with.
+
+**Animation on website**: Build a way to visualize a game based on the logs from it.
+
+**Onboard System**: Create a handheld walkthrough of starting on this game. Basic bot, concept of 'levels' to get through, hints and guides to make better as you level up, actual AI lessons built in.
+
+
 ## Implementation Challenges
 
 What development challenges have you thought about so far?  Identify any risks and briefly discuss possible workarounds / alternatives.
