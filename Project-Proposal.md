@@ -66,7 +66,7 @@ Outline your development strategy with general feature milestones - identify min
 
 Safely running user code. The running of user code is in and of itself a technical we do not have experience with, and doing so without being exposed to vulnerabilities is a challenge as well.
 
-Game mechanics can be more complicated than they seem.
+Game mechanics can be more complicated than they seem, from a technical standpoint and from a game design standpoint.
 
 ## Meeting Schedule
 
