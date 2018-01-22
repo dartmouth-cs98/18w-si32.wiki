@@ -68,6 +68,8 @@ Safely running user code. The running of user code is in and of itself a technic
 
 Game mechanics can be more complicated than they seem, from a technical standpoint and from a game design standpoint.
 
+A lot of moving parts in this project, will be important to divide work up well and communicate between groups so that all code is compatible when it is time to combine.
+
 ## Meeting Schedule
 
 You are required to spend at least 10 hours/week on development. Outline a general weekly meeting schedule with at least 1 time that everybody can make. At least that one meeting must include the entire team in the same room, in person. The rest of the 10 hours may be split into several sessions throughout the week. A nice tool for this is [when2meet](https://www.when2meet.com/).
