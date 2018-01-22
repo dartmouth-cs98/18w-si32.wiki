@@ -63,6 +63,7 @@ Outline your development strategy with general feature milestones - identify min
 
 **Cool algorithm to quantify skill of bot**: Ranking algorithms, using the environment to skew starting odds for bots to test not just head to head skill, but ability to overcome disadvantages and randomness.
 
+**Trading**: Ability to communicate between players to cooperate/trade.
 
 ## Implementation Challenges
 
