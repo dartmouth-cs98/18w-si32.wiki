@@ -27,13 +27,15 @@ What establishes our solution as categorically different from existing work is t
 
 ## Team
 
-Gabe Boning
-Kyle Dotterrer
-Robin Jayaswal
-Paul Spangfort
-Tong Xu
+- Gabe Boning
+- Kyle Dotterrer
+- Robin Jayaswal
+- Paul Spangfort
+- Tong Xu
 
-Who are your team members? Identify what skills each team member brings to the table as well as preferred work style (take charge, work alone, pair programming, etc).
+Our team seems to have a depth of experience with web and frontend apps. We don't anticipate struggling with the frontend or "typical" (CRUD) aspects of the web application, given the team's history. Most of the team has taken at least one of CS74 or 76. 
+
+We all recognize and appreciate the benefits of working together, but pragmatically think that the complex scheduling constraints for it make it hard to do so. We expect to spend about 5 hours a week of work in a team setting, and the rest working individually. 
 
 ## Strategy
 
