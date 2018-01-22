@@ -41,7 +41,7 @@ We all recognize and appreciate the benefits of working together, but pragmatica
 
 Outline your development strategy with general feature milestones - identify minimum viable product features and optional stretch goals. Explain how you plan to test your product.
 
-MVP: 
+### MVP: 
 
 **Infrastructure MVP**: Get super simple user generated code running on our server.
 * STDOUT/STDIN communication library, game agnostic
@@ -51,7 +51,7 @@ MVP:
 
 **Baseline Game Engine and Proof of Concept Bots**: Decide on a baseline game that is super simple but still has specific rules and objectives. Build the engine for this game, and simple bots that play it.
 
-Beyond:
+### Beyond:
 
 **Set up real online infrastructure to run user bots**: Docker setup to pull code from users and play them against each other.
 
