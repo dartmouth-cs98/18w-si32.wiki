@@ -61,6 +61,8 @@ Outline your development strategy with general feature milestones - identify min
 
 **Onboard System**: Create a handheld walkthrough of starting on this game. Basic bot, concept of 'levels' to get through, hints and guides to make better as you level up, actual AI lessons built in.
 
+**Cool algorithm to quantify skill of bot**: Ranking algorithms, using the environment to skew starting odds for bots to test not just head to head skill, but ability to overcome disadvantages and randomness.
+
 
 ## Implementation Challenges
 
@@ -73,3 +75,5 @@ A lot of moving parts in this project, will be important to divide work up well 
 ## Meeting Schedule
 
 You are required to spend at least 10 hours/week on development. Outline a general weekly meeting schedule with at least 1 time that everybody can make. At least that one meeting must include the entire team in the same room, in person. The rest of the 10 hours may be split into several sessions throughout the week. A nice tool for this is [when2meet](https://www.when2meet.com/).
+
+Tuesday morning. Weekends as needed (likely in our more specialized groups)
