@@ -1,11 +1,8 @@
 # Si32
-### CS98 17F
-
-(Team Photo Forthcoming)
 
 ## Problem Statement
 
-Provide an engaging online competitive platform for users to learn and hone their AI programming skills.
+Create an engaging online platform allowing users to design, implement, compete, and compare AI agents, while simultaneously honing their programming skills. 
 
 ## Impact
 
@@ -21,9 +18,9 @@ Video games provide incentives and mechanisms that retain users and draw them in
 
 ## Proposed Solution
 
-A online platform that allows users to submit their AI bots, and then pits the bots against in a shared environment.
+An online platform that allows users to submit source code that implements an AI bot, and then pits these user-design bots against one another in a shared environment to determine their competence.
 
-What establishes our solution as categorically different from existing work is the intentional focus on guided learning, to allow users without extensive programming experience the ability to use our platform. Halite and other similar arenas have all been created from the desire to identify talent, push the bounds of AI, or otherwise server their parent tech companies. With a focus on education, we reach a different user base. 
+What establishes our solution as categorically different from existing work is the intentional focus on guided learning — our objective to allow users without extensive programming experience the ability to use our platform. Halite and other similar arenas have all been created with talent identification, AI research, and other parent tech-company subservience as their primary motive. With a focus on education and community building, we intend appeal to and therefore attract a different user base. 
 
 ## Team
 
@@ -33,13 +30,13 @@ What establishes our solution as categorically different from existing work is t
 - Paul Spangfort
 - Tong Xu
 
-Our team seems to have a depth of experience with web and frontend apps. We don't anticipate struggling with the frontend or "typical" (CRUD) aspects of the web application, given the team's history. Most of the team has taken at least one of CS74 or 76. 
+Our team seems to have a depth of experience with web and frontend apps. We don't anticipate struggling with the frontend or "typical" (CRUD) aspects of the web application, given the team's history. Most of the team has taken at least one of COSC74 (Machine Learning) or COSC76 (Artificial Intelligence). 
 
 We all recognize and appreciate the benefits of working together, but pragmatically think that the complex scheduling constraints for it make it hard to do so. We expect to spend about 5 hours a week of work in a team setting, and the rest working individually. 
 
 ## Strategy
 
-Outline your development strategy with general feature milestones - identify minimum viable product features and optional stretch goals. Explain how you plan to test your product.
+An outline of our development strategy with general feature milestones.
 
 ### MVP: 
 
@@ -74,6 +71,5 @@ Game mechanics can be more complicated than they seem, from a technical standpoi
 A lot of moving parts in this project, will be important to divide work up well and communicate between groups so that all code is compatible when it is time to combine.
 
 ## Meeting Schedule
-
 
 Tuesday morning everybody meets. Weekends as needed (likely in our more specialized groups). All class times.
