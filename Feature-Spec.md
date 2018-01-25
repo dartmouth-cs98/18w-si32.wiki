@@ -1,15 +1,16 @@
+### Immediate 
 - Sessions (signup / login)
 - Bot upload (from terminal as well as online GUI)
 - Fight against another user
 - View game results (visual playback)
 - Leaderboard, filterable by user segments
 - Profile with list of your games, stats, etc.
-- SDK/Downloadable starter kit (including ability to run a local game) 
+- SDK / Downloadable starter kit (including ability to run a local game) 
 - Documentation / player guide / basic strategy guide
 - Tournament
 - Solo mode: increasing difficulty of bots to train against
 
-### Far future
+### Future
 - Online IDE to edit bots
 - Discussion forum
 - Story / universe / lore of the game
