@@ -21,7 +21,8 @@
 
 ### User stories
 - The Genius: http://app.userforge.com/personas/rbCzjfHwaLngSix6B 
-- The Gamer: http://app.userforge.com/personas/QfsuCdkwD8s5vT7zv, http://app.userforge.com/personas/LsZAcafbLJwSkctRn
+- The Gamer: http://app.userforge.com/personas/QfsuCdkwD8s5vT7zv
+- The Gamer (II): http://app.userforge.com/personas/LsZAcafbLJwSkctRn
 - The Learner: http://app.userforge.com/personas/38AE8kyyigF2Agpiu
 - The Educator: http://app.userforge.com/personas/fsyhT2dZnziczm8TS
 
