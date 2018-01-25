@@ -1,5 +1,6 @@
 ### Immediate 
 - Sessions (signup / login)
+- Maintain / present user data / statistics 
 - Bot upload (from terminal as well as online GUI)
 - Fight against another user
 - View game results (visual playback)
