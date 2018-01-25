@@ -1,20 +1,20 @@
-- Sessions (signup/login)
+- Sessions (signup / login)
 - Bot upload (from terminal as well as online GUI)
 - Fight against another user
 - View game results (visual playback)
 - Leaderboard, filterable by user segments
 - Profile with list of your games, stats, etc.
 - SDK/Downloadable starter kit (including ability to run a local game) 
-- Documentation/player guide/basic strategy guide
+- Documentation / player guide / basic strategy guide
 - Tournament
 - Solo mode: increasing difficulty of bots to train against
 
 ### Far future
-- online IDE to edit bots
-- discussion forum
-- story/universe/lore of the game
-- user choice of languages
-- support hyperparameter choices for bots (env vars to set probability thresholds, etc.)
+- Online IDE to edit bots
+- Discussion forum
+- Story / universe / lore of the game
+- User choice of languages
+- Support hyperparameter choices for bots (env vars to set probability thresholds, etc.)
 
 
 ### User stories
