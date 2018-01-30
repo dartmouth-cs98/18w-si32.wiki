@@ -4,11 +4,12 @@ user: {
     elo,
     rank,
     bots,
-    number of followers,
-    number following,
+    followers,
+    following,
     country of origin,
     win/loss/draw ratio,
-    average length of games
+    average length of games,
+    ngames,
 },
 bot: {
     name,
@@ -16,12 +17,14 @@ bot: {
     production capacity over time,
     area controlled over time,
     matches,
+    code
 },
 match: {
     players,
     length,
     outcome    
 },
+(following are structures for game state)
 match (in progress): {
     players,
     elapsed time
