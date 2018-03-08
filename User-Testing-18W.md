@@ -1,5 +1,3 @@
-# User Testing Log
-
 ## Iteration 0 (6 March 2018)
 
 We did a marginal job of implementing user testing when met with our first opportunity to do so at end-of-term demos (indeed, using the word 'marginal' places a _loose_ upper bound on the quality of this testing). 
