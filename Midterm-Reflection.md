@@ -1,5 +1,3 @@
-# Project Term 2 Plan and Reflection Worksheet
-
 ## Original idea
 
 _Revisit your original goals (check out your project proposal)._
