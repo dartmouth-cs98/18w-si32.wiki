@@ -57,7 +57,18 @@ _Think about where the project is headed._
 
 #### What are some questions that you/users have about direction/features/functionality that could use validation?
 
+* Is our online user interface functional?
+* Is our online user interface aesthetically pleasing? 
+* Is the game engaging?
+* Is the game not complex enough?
+* Is the game too complex?
+* Is there an easily recognizable dominant strategy?
+* Is the procedure for designing, implementing, uploading bots intuitive? 
+* How do we implement an onboarding process? 
+
 #### How might you validate this? (e.g. discussion with your team, advice from me, polling the class, asking users, and/or collecting and analyzing usage data.) 
+
+We will answer these questions by continuing to use the platform ourselves and engaging a diverse set of outside users. To supplement the latter component, we will create a dedicated Slack channel to facilitate discussion of user testing results and potential improvements. 
 
 ## Vision
 
@@ -65,11 +76,23 @@ _Refine your vision._
 
 #### How does the current feedback or user testing change how you think about the direction of the project?
 
+It is clear from both talking to users at the demo as well as other 98 project groups that we have been focusing heavily on implementing and improving the product itself while simultaneously failing to make progress towards making the product accessible to new users. This includes not only technical documentation, but also crafting a compelling story that motivates gameplay. 
+
 #### If you were to consider a pivot or adjustment in what the product is, what would it be?
+
+We see two (2) potential opportunities to effectively pivot. 
+
+1. Technical regression in order to target a more lay audience. This would include an increased focus on beginner-friendly documentation, shifting our marketing strategy, and potentially even decreasing the complexity of the game. 
+
+2. Technical progression in order to target a more advanced audience. This would include a decreased focus on beginner-friendly documentation, and instead adding support for more advanced artificial intelligence and machine learning techniques. Rather than catering to a general audience, we would instead focus on cutting edge technical advances and pushing the frontiers of the AI field. 
 
 #### In an ideal world if you could build out your project to be anything without any constraints of time or skill what would you want to do? Dream big — you can do more than you think. Try to push yourselves. You will be rewarded for trying something challenging.
 
+Going off of 2. above, our ideal product would be a platform utilized by top AI researchers to make breakthroughs and would include a built-in AGI. 
+
 #### Mission Statement
+
+We endeavor to create a platform that makes the exploration of artificial intelligence programming engaging for users while also being advanced enough to make meaningful contributions to the field. 
 
 ## How to get there
 
