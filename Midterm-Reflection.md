@@ -103,7 +103,7 @@ We see two (2) potential opportunities to effectively pivot.
 
 #### In an ideal world if you could build out your project to be anything without any constraints of time or skill what would you want to do? Dream big — you can do more than you think. Try to push yourselves. You will be rewarded for trying something challenging.
 
-Going off of 2. above, our ideal product would be a platform utilized by top AI researchers to make breakthroughs and would include a built-in AGI. 
+Going off of #2 above, our ideal product would be a platform utilized by top AI researchers to make breakthroughs and would include a built-in AGI. 
 
 #### Mission Statement
 
