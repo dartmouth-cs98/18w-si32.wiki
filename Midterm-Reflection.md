@@ -47,9 +47,24 @@ We are still quite pleased with the direction that our project is headed. We are
 
 _What feedback from last term do you think is relevant and interesting to incorporate. List your feedback and label them with how they stack up for your vision._
 
-* [critical 🔥]
-* [stretch goal 🍦]
-* [rejected ⛔]
+* Critical: 🔥
+* Stretch Goal: 🍦
+* Rejected: ⛔
+
+**Questions**
+
+* What are the rules of this game? (🔥)
+* What game is this / is this a game that you came up with yourselves? (🔥)
+* What are the other games that you can play? (🔥)
+* Is the game deterministic? (🔥)
+* What happens if two identical bots play against one another? (🔥)
+* What is the nature of the visualization? (🔥)
+* How do you ensure that other users are not able to manipulate your system / my bot code when I am playing a match against them? (🔥)
+
+**Comments**
+
+* Implement the ability to comment on specific matches (🍦)
+* Implement 'step' functionality to allow for more effective local bot development and debugging (🍦)
 
 ## Questions
 
@@ -96,6 +111,17 @@ We endeavor to create a platform that makes the exploration of artificial intell
 
 ## How to get there
 
-_Now that you've thought about where your project is headed and where you want it to go write down how might approach getting there._
+_Now that you've thought about where your project is headed and where you want it to go write down how you might approach getting there._
 
-#### Next Steps
+#### Step 1: Production-ready Product
+
+* Documentation!
+* Improve the user interface. 
+* Tweak game as needed. 
+
+#### Step 2: Blastoff
+
+* Demographic analysis of users to determine our organic audience. 
+* Incorporating this analysis into future development. 
+* Evolve, Differentiate to target niche market, and Dominate. 
+
