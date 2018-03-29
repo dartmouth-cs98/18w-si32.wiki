@@ -41,7 +41,7 @@ We are still quite pleased with the direction that our project is headed. We are
 
 #### What do you wish had gone differently / are there features you wish you hadn't made or made differently?
 
-404 Not Found
+Ideally we would have been able to do game visualization and direct game-related features on the web earlier in the term. But the game development had to happen first, so we went far into other web aspects while the game was still being worked on. The visualization ended up being one of the last features that was written. 
 
 ## Feedback
 
