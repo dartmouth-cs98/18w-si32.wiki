@@ -1,6 +1,6 @@
 _A work-in-progress overview of the Monad game._
 
-## High Level Considerations
+## High Level
 
 * Turn based
 * Simple / constrained instruction set
