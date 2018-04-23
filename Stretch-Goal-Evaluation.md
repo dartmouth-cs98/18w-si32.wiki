@@ -22,6 +22,21 @@ _Other Potential Cooperation Method_
 
 Formal teams that are set up prior to the beginning of the match. 
 
+
+### Support for multiple programming languages
+
+_Description_
+The stretch goal I wanted to implement was providing support for bots written in different programming languages. I think it would be one of the easiest ways of opening up the platform to a wider audience, as many people who may be interested in our product and have a programming background may not want to have to learn a new language to play the game. 
+
+_What is standing in the way of realizing this_
+Right now we use pickle to serialize our objects through the standard streams, will have to see if we can either use pickle for other languages, or find some other way to serialize our objects. 
+
+_My partner_ 
+I discussed it with Jon Gonzalez, great guy
+
+_How did I feel presenting it_
+Warm. Accepted. Supported. 
+
 # Team Discussion
 
 Everyone presented their ideas and we are interested in all of them ("trade" mechanic, hyperparameters, support of multiple languages, interactive tutorial/scaling bot levels). We briefly considered the implementation challenges posed by every goal, as well as what we felt the overall benefit to the final product would be. 
