@@ -13,4 +13,6 @@ Some specific possibilities/challenges/positives discussed:
  
 # Chosen Stretch Goal
 
+Hyperparameters milestone: https://github.com/dartmouth-cs98/18w-si32/milestone/12
+
 Steal the declaration of independence
