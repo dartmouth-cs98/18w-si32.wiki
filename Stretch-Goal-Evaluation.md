@@ -1,4 +1,10 @@
 # Individual Goals
+### Hyperparameters
+
+Allow users to use variables in their bot code, and then specify the values for those variables/parameters via the Monad web UI. This way, users can quickly iterate on bots, experiment with different strategies, and even "tune" their bots based on their opponent or a specific match.
+
+We could even allow users to specify ranges for parameters, and then determine the optimal values for them. 
+
 
 ### In-Game Cooperation 
 
