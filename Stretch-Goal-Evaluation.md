@@ -1,5 +1,26 @@
 # Individual Goals
 
+### In-Game Cooperation 
+
+_Description_
+
+The stretch goal that I see as most worthy of pursuit is the implementation of in-game game-theoretic reasoning capabilities. In other words, the bots that users implement should have the capability / responsibility to consider the possibility of cooperation with their opponent(s). 
+
+_Why is it critical?_
+
+This is critical because it would **vastly** increase the complexity of the game, lead to a higher-dimensional space of in-game interactions, and produce more interesting outcomes. This new functionality would also further differentiate our product from competitors. 
+
+_What is standing in the way of realizing this?_
+
+There are three (3) primary factors standing in the way of realizing this:
+
+* Lack of theoretical knowledge (regarding game theory, multi-agent systems, etc.) to formally / concretely specify the problem and our proposed solution(s) to it 
+* Lack of technical competence to actually implement this functionality in a convincing way
+* Possibility that this functionality would actually _detract_ from the product - would this add too much complexity to the game, so much that it would effectively scare potential users away? 
+
+_Other Potential Cooperation Method_
+
+Formal teams that are set up prior to the beginning of the match. 
 
 # Team Discussion
 
